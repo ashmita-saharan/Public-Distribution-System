@@ -14,7 +14,7 @@ app = FastAPI(title="PDS Monitoring API", version="1.0.0")
 # Allow React frontend
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["*"],   # later replace with your React URL
+    allow_origins=["*"],   # React URL
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
